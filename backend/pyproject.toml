@@ -1,0 +1,26 @@
+[project]
+name = "stt-backend"
+version = "0.1.0"
+description = "Real-time Multilingual Speech-to-Text (Hinglish) Backend"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["app/tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+explicit_package_bases = true
+namespace_packages = true
+warn_return_any = true
+warn_unused_configs = true
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = [
+    "faster_whisper.*",
+    "alembic.*",
+]
+ignore_missing_imports = true
