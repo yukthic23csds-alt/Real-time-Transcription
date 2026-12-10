@@ -9,7 +9,7 @@
 ![Whisper](https://img.shields.io/badge/STT-faster--whisper-black)
 ![Database](https://img.shields.io/badge/DB-PostgreSQL%20%7C%20SQLite-4169E1?logo=postgresql&logoColor=white)
 
----
+
 
 ## ✨ Features
 
@@ -219,6 +219,16 @@ npm run build      # type-checks and builds
 | Transcription lags behind speech | You are likely on CPU. Use a smaller model or run on a machine with a GPU. |
 | Hindi words come out poorly | Use a larger Whisper model. Very small models are weak on Hindi. |
 | Frontend cannot reach the API | Check that the backend is on port `8000` and that CORS allows the frontend origin. |
+
+---
+
+## ⚠️ Known Limitations
+
+- **Simulated streaming:** Whisper is not a true streaming model, so partial results are re-transcriptions of a growing buffer and may change slightly before the final result locks in.
+- **CPU latency:** the default `small` model on CPU can lag behind fast speech. A GPU or a smaller model improves responsiveness.
+- **Hindi accuracy:** smaller Whisper models are weaker on Hindi and Hinglish. Larger models help, at the cost of speed.
+- **Per-utterance language detection:** language is detected per utterance, so very short utterances may be misclassified.
+- **Single-user:** there is no authentication yet, so all transcripts are shared in one history.
 
 ---
 
