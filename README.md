@@ -9,18 +9,7 @@
 ![Whisper](https://img.shields.io/badge/STT-faster--whisper-black)
 ![Database](https://img.shields.io/badge/DB-PostgreSQL%20%7C%20SQLite-4169E1?logo=postgresql&logoColor=white)
 
----
 
-## 🎬 Demo
-
-<!-- Replace with your own screenshot or GIF -->
-![Live transcription demo](docs/demo.gif)
-
-| Live transcription | History dashboard |
-|---|---|
-| ![Record page](docs/record.png) | ![History page](docs/history.png) |
-
----
 
 ## ✨ Features
 
